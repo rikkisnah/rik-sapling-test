@@ -41,17 +41,19 @@ practice above it. At `remote/main` the .md files are absent; use
 - Hashes deliberately live only in `sl` output / TASKS.md demo evidence,
   because amending the docs commit rewrites all descendant hashes.
 - Tracked files at top: `README.md`, `greet.py`, `test_greet.py`,
-  `MEMORY.md`, `CONTEXT.md`, `TASKS.md`.
-- Untracked noise to ignore: `__pycache__/*.pyc` (from running tests).
+  `MEMORY.md`, `CONTEXT.md`, `TASKS.md`, `.gitignore`, and
+  `rust-playground/` (Cargo crate; `target/` is ignored).
 - Nothing pushed. All drill/setup work is local draft history.
 - Checks at top: `python3 -m unittest -v` -> OK;
-  `python3 greet.py Rik` -> `Hello, Rik!`.
+  `python3 greet.py Rik` -> `Hello, Rik!`;
+  `cargo test --manifest-path rust-playground/Cargo.toml` -> 2 passed.
 
 ## File map
 
 | File | Role |
 | --- | --- |
 | `greet.py`, `test_greet.py` | Drill fixture code and tests |
+| `rust-playground/` | Rust scratch crate; one experiment per `src/bin/*.rs`, checked in as its own draft commit |
 | `MEMORY.md` | Durable lessons, profile, gotchas |
 | `CONTEXT.md` | This file: resumable current-state snapshot |
 | `TASKS.md` | Drill curriculum (Drills 1-3 fully documented) |

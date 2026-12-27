@@ -1,0 +1,6 @@
+[package]
+name = "rust-playground"
+version = "0.1.0"
+edition = "2021"
+description = "Scratch crate for learning Rust; one experiment per src/bin/*.rs"
+default-run = "rust-playground"
