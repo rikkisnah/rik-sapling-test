@@ -42,7 +42,8 @@ practice above it. At `remote/main` the .md files are absent; use
   because amending the docs commit rewrites all descendant hashes.
 - Tracked files at top: `README.md`, `greet.py`, `test_greet.py`,
   `MEMORY.md`, `CONTEXT.md`, `TASKS.md`, `.gitignore`, and
-  `rust-playground/` (Cargo crate; `target/` is ignored).
+  `rust-playground/` (Cargo crate; `target/` is ignored), and
+  `python-playground/` (uv project; `.venv/` is ignored).
 - Nothing pushed. All drill/setup work is local draft history.
 - Checks at top: `python3 -m unittest -v` -> OK;
   `python3 greet.py Rik` -> `Hello, Rik!`;
@@ -54,6 +55,7 @@ practice above it. At `remote/main` the .md files are absent; use
 | --- | --- |
 | `greet.py`, `test_greet.py` | Drill fixture code and tests |
 | `rust-playground/` | Rust scratch crate; one experiment per `src/bin/*.rs`, checked in as its own draft commit |
+| `python-playground/` | Python scratch project (uv); one experiment per `experiments/*.py`, checked in as its own draft commit |
 | `MEMORY.md` | Durable lessons, profile, gotchas |
 | `CONTEXT.md` | This file: resumable current-state snapshot |
 | `TASKS.md` | Drill curriculum (Drills 1-3 fully documented) |
