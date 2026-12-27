@@ -56,6 +56,7 @@ practice above it. At `remote/main` the .md files are absent; use
 | `greet.py`, `test_greet.py` | Drill fixture code and tests |
 | `rust-playground/` | Rust scratch crate; one experiment per `src/bin/*.rs`, checked in as its own draft commit |
 | `python-playground/` | Python scratch project (uv); one experiment per `experiments/*.py`, checked in as its own draft commit |
+| `saveall.sh`, `getall.sh` | Workspace `save-all`/`get-all` hooks: `sl`-based commit + pull --rebase + `push --to main` / pull --rebase |
 | `MEMORY.md` | Durable lessons, profile, gotchas |
 | `CONTEXT.md` | This file: resumable current-state snapshot |
 | `TASKS.md` | Drill curriculum (Drills 1-3 fully documented) |
