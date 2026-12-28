@@ -1,0 +1,6 @@
+{
+    "rust-analyzer.linkedProjects": ["rust-playground/Cargo.toml"],
+    "rust-analyzer.server.extraEnv": {
+        "PATH": "/opt/homebrew/bin:${env:PATH}"
+    }
+}
