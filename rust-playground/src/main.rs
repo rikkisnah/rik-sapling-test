@@ -1,4 +1,4 @@
 fn main() {
-    let name = "world1";
-    println!("Hello, {}!", name);
+    let (name, greeting) = ("world1", "Hello");
+    println!("{}, {}!", greeting, name);
 }
