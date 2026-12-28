@@ -1,4 +1,5 @@
 fn main() {
-    let (name, greeting) = ("world1", "Hello");
-    println!("{}, {}!", greeting, name);
+    for i in 0..5 {
+        println!("{}", i);
+    }
 }
