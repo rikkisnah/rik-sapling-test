@@ -61,6 +61,33 @@ practice above it. At `remote/main` the .md files are absent; use
 | `CONTEXT.md` | This file: resumable current-state snapshot |
 | `TASKS.md` | Drill curriculum (Drills 1-3 fully documented) |
 
+## Rust study (2026-12-27)
+
+Sources, so practice in `rust-playground/` lines up with what Rik is reading:
+
+- Educative course "Rust Programming Language" (122 lessons, 16 modules):
+  https://www.educative.io/courses/rust-programming-language
+  - Current position (2026-12-27): Chapter 3 "Rust Variables", lesson
+    "What Are Variables?" — `let` bindings, immutable by default, `mut`,
+    initialization, assigning multiple variables.
+    https://www.educative.io/courses/rust-programming-language/what-are-variables
+- Book "Rust Programming Language: Mastering Modern Systems Programming"
+  by Robert Hervin. In the link-shared Google Drive folder "rebuilt"
+  (anyone with the link; agents can fetch it since 2026-12-27):
+  https://drive.google.com/drive/folders/1L_raDyhWkQpApBjKfEG0HMOYGEV_AW7p
+  - This file: https://drive.google.com/file/d/1wAh_6z1nL7fnxguaSgOtxIsYl5dENwIp/view
+  - Verified 2026-12-27: downloaded PDF is byte-identical (MD5
+    2c14fcfd41ef0096712e46db7b62ce3b) to the local copy below.
+  - Local copy on this Mac (searchable Markdown + PDF/EPUB):
+    `~/src/rikkisnah/rik-ebooks/rust-programming-language/`
+  - Chapter 2 "Variables, Data Types, and Constants" matches the current
+    Educative lesson and adds shadowing and `const`.
+
+Practice loop: one exercise per lesson/chapter as
+`rust-playground/src/bin/<topic>.rs`; run cargo check → run → test → fmt →
+clippy; check in as one draft commit per exercise. Update "Current
+position" above as lessons progress.
+
 ## How this repo differs from Meta (important)
 
 - Same core model transfers: draft stacks, smartlog, amend/restack,
