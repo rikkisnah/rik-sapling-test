@@ -1,0 +1,26 @@
+python_library(
+    name = "python_playground",
+    srcs = {
+        "python_playground/__init__.py": "src/python_playground/__init__.py",
+        "python_playground/__main__.py": "src/python_playground/__main__.py",
+    },
+    base_module = "",
+    visibility = ["PUBLIC"],
+)
+
+python_binary(
+    name = "main",
+    main_function = "python_playground.__main__.main",
+    deps = [":python_playground"],
+)
+
+python_binary(
+    name = "template",
+    main = "experiments/_template.py",
+)
+
+python_test(
+    name = "test-greet",
+    srcs = ["tests/test_greet.py"],
+    deps = [":python_playground"],
+)

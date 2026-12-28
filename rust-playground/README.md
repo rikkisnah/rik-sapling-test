@@ -54,3 +54,17 @@ cargo fmt
 ```
 
 `target/` is ignored (see repo `.gitignore`), so builds never get checked in.
+
+## Buck2
+
+From the repo root, the same code also builds with Buck2:
+
+```bash
+buck2 build //rust-playground/...
+buck2 run //rust-playground:main
+buck2 run //rust-playground:hello
+buck2 test //rust-playground:lib-test
+```
+
+A new `src/bin/<name>.rs` also needs a matching `rust_binary` in
+`BUCK`. See `../BUCK2.md`.

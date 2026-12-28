@@ -1,3 +1,4 @@
 __pycache__/
 rust-playground/target/
 python-playground/.venv/
+buck-out/

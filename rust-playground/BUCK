@@ -1,0 +1,39 @@
+rust_library(
+    name = "rust_playground",
+    srcs = ["src/lib.rs"],
+    crate = "rust_playground",
+    crate_root = "src/lib.rs",
+    edition = "2021",
+    visibility = ["PUBLIC"],
+)
+
+rust_binary(
+    name = "main",
+    srcs = ["src/main.rs"],
+    crate_root = "src/main.rs",
+    edition = "2021",
+    deps = [":rust_playground"],
+)
+
+rust_binary(
+    name = "template",
+    srcs = ["src/bin/_template.rs"],
+    crate_root = "src/bin/_template.rs",
+    edition = "2021",
+)
+
+rust_binary(
+    name = "hello",
+    srcs = ["examples/hello.rs"],
+    crate_root = "examples/hello.rs",
+    edition = "2021",
+    deps = [":rust_playground"],
+)
+
+rust_test(
+    name = "lib-test",
+    srcs = ["src/lib.rs"],
+    crate = "rust_playground",
+    crate_root = "src/lib.rs",
+    edition = "2021",
+)

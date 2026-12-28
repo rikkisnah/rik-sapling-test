@@ -60,3 +60,17 @@ sl                                                    # see the new draft commit
 
 Shared code goes in `src/python_playground/`; fixing your latest
 experiment later is just `sl amend`.
+
+## Buck2
+
+From the repo root, the same code also builds with Buck2:
+
+```bash
+buck2 build //python-playground/...
+buck2 run //python-playground:main -- Rik
+buck2 run //python-playground:template
+buck2 test //python-playground:test-greet
+```
+
+A new `experiments/<name>.py` also needs a matching `python_binary` in
+`BUCK`. See `../BUCK2.md`.

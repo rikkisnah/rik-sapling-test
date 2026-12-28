@@ -57,9 +57,21 @@ practice above it. At `remote/main` the .md files are absent; use
 | `rust-playground/` | Rust scratch crate; one experiment per `src/bin/*.rs`, checked in as its own draft commit |
 | `python-playground/` | Python scratch project (uv); one experiment per `experiments/*.py`, checked in as its own draft commit |
 | `saveall.sh`, `getall.sh` | Workspace `save-all`/`get-all` hooks: `sl`-based commit + pull --rebase + `push --to main` / pull --rebase |
+| `.buckconfig`, `.buckroot`, `toolchains/BUCK`, `*/BUCK`, `BUCK2.md` | Buck2 project at the repo root (bundled prelude + demo toolchains); Rust and Python targets per playground; see `BUCK2.md` |
 | `MEMORY.md` | Durable lessons, profile, gotchas |
 | `CONTEXT.md` | This file: resumable current-state snapshot |
 | `TASKS.md` | Drill curriculum (Drills 1-3 fully documented) |
+
+## Buck2 (2026-12-28)
+
+- Installed via Meta's `install.sh` to `~/.local/bin/buck2`
+  (2026-12-28-af852f...) on this Mac; scaffold matches `buck2 init`
+  output, with the generated sample target replaced by real targets.
+- Verified: `buck2 build //rust-playground/... //python-playground/...`,
+  `buck2 run` for both mains, templates, and the Rust hello example,
+  and `buck2 test` for `lib-test` + `test-greet` (2 pass each).
+  Cargo and `uv` workflows were re-run and still pass.
+- Learning workflow and target table: `BUCK2.md`.
 
 ## Rust study (2026-12-27)
 
